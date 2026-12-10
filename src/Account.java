@@ -71,9 +71,9 @@ public class Account {
 
             public int credit(int amount){
 
-            this.balance=this.balance + amount;
+            this.balance =this.balance + amount;
 
-            return amount;
+            return balance;
             }
 
 
@@ -85,7 +85,8 @@ public class Account {
             }else{
                 System.out.println("your balance not enough");
             }
-            return amount;
+            return balance;
+
             }
 
 

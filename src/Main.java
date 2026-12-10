@@ -18,8 +18,11 @@ void main() {
             account1.setId("1");
             account1.setName("mohammed");
             account1.credit(50000); // credit method
+    account1.credit(500); // credit method
+    System.out.println("the credit   "+account1.credit(500));
+    System.out.println("the balance after credit " + account1.getBalance());
 
-            account1.debit(40000);  // debit method
+//            account1.debit(40000);  // debit method
 
 
 

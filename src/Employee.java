@@ -65,13 +65,8 @@ public class Employee {
 
     public int raisedSalary(int percent){
 
-        if(salary < 5000){
-            salary=this.salary + (this.salary * percent /100 );
-        }else{
-            System.out.println("Your are not qualified for raised in your salary");
-        }
+        return salary + 500;
 
-        return salary;
     }
 
 
